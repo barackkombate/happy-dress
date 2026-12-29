@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Dress | Votre satisfaction, notre bonheur</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Barre d'annonce -->
+  <div class="barre-annonce">
+    <span>Happy Dress • Kara, Togo • Commandes & infos via WhatsApp : +228 90 75 96 51</span>
+  </div>
+
+  <!-- En-tête -->
+  <header class="entete-principale">
+    <div class="conteneur-entete">
+      <a href="#" class="logo">HAPPY <span>DRESS</span></a>
+
+      <div class="zone-recherche">
+        <input type="text" id="barreRecherche" placeholder="Rechercher un habit, chaussure, veste, valise...">
+        <button id="boutonRecherche" aria-label="Rechercher">🔍</button>
+      </div>
+
+      <button class="bouton-panier" id="ouvrirPanier">
+        <span>🛒 Panier</span>
+        <span class="badge-panier" id="compteurPanier">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="conteneur-principal">
+    <!-- Section d'accroche -->
+    <section class="hero">
+      <div class="hero-contenu">
+        <h1>Happy Dress</h1>
+        <p class="slogan">Votre satisfaction, notre bonheur</p>
+        <p class="sous-titre">Habits • Chaussures • Vestes • Colliers • Valises</p>
+      </div>
+    </section>
+
+    <!-- Filtres par catégorie -->
+    <section class="section-filtres">
+      <div class="boutons-filtres">
+        <button class="bouton-filtre actif" data-categorie="tous">Tous les produits</button>
+        <button class="bouton-filtre" data-categorie="habits">Habits</button>
+        <button class="bouton-filtre" data-categorie="chaussures">Chaussures</button>
+        <button class="bouton-filtre" data-categorie="vestes">Vestes</button>
+        <button class="bouton-filtre" data-categorie="colliers">Colliers</button>
+        <button class="bouton-filtre" data-categorie="valises">Valises</button>
+      </div>
+      <p class="compteur-resultats" id="texteResultats">Affichage de tous les produits</p>
+    </section>
+
+    <!-- Grille des produits -->
+    <section class="grille-produits" id="grilleProduits">
+      <!-- Généré automatiquement par script.js -->
+    </section>
+  </main>
+
+  <!-- Tiroir du panier -->
+  <div class="voile-panier" id="voilePanier">
+    <div class="tiroir-panier">
+      <div class="entete-panier">
+        <h2>Votre Panier</h2>
+        <button id="fermerPanier" aria-label="Fermer">✕</button>
+      </div>
+      <div class="liste-panier" id="listePanier">
+        <p class="panier-vide">Votre panier est vide.</p>
+      </div>
+      <div class="total-panier">
+        <div class="ligne-total">
+          <span>Total :</span>
+          <span id="montantTotal">0 FCFA</span>
+        </div>
+        <button class="bouton-commander" id="boutonCommander">Commander sur WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pied de page -->
+  <footer class="pied-page">
+    <div class="conteneur-footer">
+      <p><strong>Happy Dress</strong> — Votre satisfaction, notre bonheur</p>
+      <p>📍 Kara, Togo | 📞 +228 90 75 96 51 | ✉️ <a href="mailto:dress@happydress.com">dress@happydress.com</a></p>
+      <p class="copyright">&copy; 2026 Happy Dress. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
